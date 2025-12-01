@@ -1,3 +1,4 @@
+output,pages,notes
 Chapter 13,557-617,Include basic I/O model & storage; skim most
 Chapter 14,619-697,Include B-trees; hash; bitmap indexes; skip multidimensional indexes
 Chapter 15,701-757,Include sort-based; hash-based; nested-loop; cost model
