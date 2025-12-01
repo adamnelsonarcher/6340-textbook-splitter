@@ -1,7 +1,8 @@
-output,pages,notes
-Relational Algebra Basics,12-25,
-Functional Dependencies and Normal Forms,150-170,Add 10 if printed page 1 starts later
-Transactions Overview,350-359,Example with a simple single range
-Indexes and Query Processing,210-215,Another short slice
-
-
+Chapter 13,557-617,Include basic I/O model & storage; skim most
+Chapter 14,619-697,Include B-trees; hash; bitmap indexes; skip multidimensional indexes
+Chapter 15,701-757,Include sort-based; hash-based; nested-loop; cost model
+Chapter 16,759-841,Include algebraic laws; cost estimation; join ordering; plan selection
+Chapter 17,843-881,Include recovery models; undo/redo; checkpoints
+Chapter 18,883-950,Include 2PL; lock modes; timestamps; skip tree protocol
+Chapter 19,953-983,Include recoverability; deadlocks; skip details of long transactions
+Chapter 20,985-1033,Include 20.1; 20.3; 20.4; 20.5; 20.6; skip 20.2; 20.7; 20.8
